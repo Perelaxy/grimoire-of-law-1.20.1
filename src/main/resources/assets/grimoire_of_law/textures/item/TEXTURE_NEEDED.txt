@@ -1,0 +1,8 @@
+This directory needs a 16x16 PNG file named 'contract.png'
+
+For testing, you can:
+1. Copy Minecraft's paper.png texture and rename it
+2. Create a simple 16x16 image in any image editor
+3. The mod will work but show a missing texture until you add this file
+
+Recommended: Use a scroll or parchment appearance

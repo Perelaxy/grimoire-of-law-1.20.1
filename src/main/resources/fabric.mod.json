@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "grimoire_of_law",
+	"version": "${version}",
+	"name": "Grimoire of Law",
+	"description": "Adds protection contracts that punish players with permanent heart loss when violated",
+	"authors": [
+		"Pozzums"
+	],
+	"contact": {
+		"homepage": "https://github.com/yourusername/grimoire-of-law",
+		"sources": "https://github.com/yourusername/grimoire-of-law"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/grimoire_of_law/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.pozzums.grimoire_of_law.GrimoireOfLaw"
+		],
+		"client": [
+			"net.pozzums.grimoire_of_law.client.GOLClient"
+		],
+		"fabric-datagen": [
+			"net.pozzums.grimoire_of_law.GrimoireOfLawDataGenerator"
+		]
+	},
+	"mixins": [
+		"grimoire_of_law.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

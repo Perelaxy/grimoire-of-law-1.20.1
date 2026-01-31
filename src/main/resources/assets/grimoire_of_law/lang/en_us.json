@@ -1,0 +1,7 @@
+{
+  "item.grimoire_of_law.contract": "Protection Contract",
+  "container.grimoire_of_law.contract": "Protection Contract",
+  "command.grimoire_of_law.contract.create": "Create a protection contract",
+  "command.grimoire_of_law.contract.sign": "Sign a contract you're holding",
+  "command.grimoire_of_law.contract.forcesign": "Force sign a contract (admin only)"
+}
